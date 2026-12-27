@@ -1,0 +1,33 @@
+{
+ "n": 5707,
+ "name": "Old Photographs Chronicler",
+ "function": "old photographs chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#ff6e6e",
+ "layout": "letter",
+ "port": 57070,
+ "defaults": [
+  26.0,
+  6.5,
+  3.0,
+  7.0
+ ],
+ "result": [
+  19.5,
+  2.79,
+  26.0,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (old photographs)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"22\" y=\"28\" width=\"76\" height=\"64\" rx=\"6\" fill=\"none\" stroke=\"#ff6e6e\" stroke-width=\"6\"/><circle cx=\"44\" cy=\"48\" r=\"7\" fill=\"#ff6e6e\"/><path d=\"M24 86 l24-22 16 14 12-10 22 18\" fill=\"none\" stroke=\"#ff6e6e\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M34 104 h52\" stroke=\"#ff6e6e\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
