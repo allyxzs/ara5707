@@ -1,0 +1,10 @@
+name: ara5707
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Old Photographs Chronicler — old photographs chronicler with timeline, milestones, notes and retrospective (ARA 5707, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5707:
+    main: src/main.cr
